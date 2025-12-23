@@ -1,0 +1,29 @@
+{
+  "auth": {
+    "welcome": "भक्ती हबमध्ये आपले स्वागत आहे",
+    "enterPhoneNumber": "सुरू ठेवण्यासाठी तुमचा फोन नंबर प्रविष्ट करा",
+    "phoneNumberPlaceholder": "फोन नंबर",
+    "sendOtp": "OTP पाठवा",
+    "verifyOtp": "OTP सत्यापित करा",
+    "enterOtpSent": "{{phone}} वर पाठवलेला OTP प्रविष्ट करा",
+    "verify": "सत्यापित करा",
+    "invalidPhoneNumber": "कृपया वैध फोन नंबर प्रविष्ट करा",
+    "invalidOtp": "कृपया वैध 6-अंकी OTP प्रविष्ट करा",
+    "otpSendFailed": "OTP पाठविण्यात अयशस्वी. कृपया पुन्हा प्रयत्न करा.",
+    "otpVerificationFailed": "अवैध OTP. कृपया पुन्हा प्रयत्न करा."
+  },
+  "navigation": {
+    "home": "मुख्यपृष्ठ",
+    "mandirs": "मंदिरे",
+    "shorts": "शॉर्ट्स",
+    "donations": "दान",
+    "profile": "प्रोफाईल"
+  },
+  "home": {
+    "greeting": "नमस्कार",
+    "loadingLocation": "स्थान लोड करत आहे...",
+    "nearbyMandirs": "जवळील मंदिरे",
+    "upcomingEvents": "आगामी कार्यक्रम"
+  },
+  "error": "त्रुटी"
+}

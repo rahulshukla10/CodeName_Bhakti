@@ -1,0 +1,47 @@
+{
+  "auth": {
+    "welcome": "Welcome to Bhakti Hub",
+    "enterPhoneNumber": "Enter your phone number to continue",
+    "phoneNumberPlaceholder": "Phone Number",
+    "sendOtp": "Send OTP",
+    "verify": "Verify"
+  },
+  "navigation": {
+    "home": "Home",
+    "mandirs": "Mandirs",
+    "events": "Events",
+    "donations": "Donations",
+    "profile": "Profile"
+  },
+  "home": {
+    "welcome": "Welcome",
+    "nearbyMandirs": "Nearby Mandirs",
+    "upcomingEvents": "Upcoming Events"
+  },
+  "mandirs": {
+    "title": "Nearby Mandirs",
+    "subtitle": "Discover temples and spiritual places near you",
+    "searchPlaceholder": "Search mandirs by name or location...",
+    "found": "Mandirs Found",
+    "distance": "Distance",
+    "getDirections": "Get Directions",
+    "verified": "Verified",
+    "timings": "Timings",
+    "contact": "Contact"
+  },
+  "events": {
+    "title": "Upcoming Events",
+    "subtitle": "Discover spiritual events and gatherings near you",
+    "found": "Events Found",
+    "allTypes": "All",
+    "getDirections": "Get Directions",
+    "recurring": "Recurring Event"
+  },
+  "location": {
+    "gettingLocation": "Getting your location...",
+    "permissionDenied": "Location permission denied. Please enable location access in your browser settings.",
+    "unavailable": "Location information is unavailable.",
+    "timeout": "Location request timed out.",
+    "tryAgain": "Try Again"
+  }
+}

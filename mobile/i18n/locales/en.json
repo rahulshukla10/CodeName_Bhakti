@@ -1,0 +1,30 @@
+{
+  "auth": {
+    "welcome": "Welcome to Bhakti Hub",
+    "enterPhoneNumber": "Enter your phone number to continue",
+    "phoneNumberPlaceholder": "Phone Number",
+    "sendOtp": "Send OTP",
+    "verifyOtp": "Verify OTP",
+    "enterOtpSent": "Enter OTP sent to {{phone}}",
+    "verify": "Verify",
+    "invalidPhoneNumber": "Please enter a valid phone number",
+    "invalidOtp": "Please enter a valid 6-digit OTP",
+    "otpSendFailed": "Failed to send OTP. Please try again.",
+    "otpVerificationFailed": "Invalid OTP. Please try again."
+  },
+  "navigation": {
+    "home": "Home",
+    "mandirs": "Mandirs",
+    "shorts": "Shorts",
+    "donations": "Donations",
+    "profile": "Profile"
+  },
+  "home": {
+    "greeting": "Welcome",
+    "loadingLocation": "Loading location...",
+    "nearbyMandirs": "Nearby Mandirs",
+    "upcomingEvents": "Upcoming Events"
+  },
+  "error": "Error"
+}
+

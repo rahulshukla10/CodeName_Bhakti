@@ -1,0 +1,29 @@
+{
+  "auth": {
+    "welcome": "பக்தி ஹப் க்கு வரவேற்கிறோம்",
+    "enterPhoneNumber": "தொடர உங்கள் தொலைபேசி எண்ணை உள்ளிடவும்",
+    "phoneNumberPlaceholder": "தொலைபேசி எண்",
+    "sendOtp": "OTP அனுப்பு",
+    "verifyOtp": "OTP சரிபார்க்கவும்",
+    "enterOtpSent": "{{phone}} க்கு அனுப்பிய OTPஐ உள்ளிடவும்",
+    "verify": "சரிபார்க்கவும்",
+    "invalidPhoneNumber": "சரியான தொலைபேசி எண்ணை உள்ளிடவும்",
+    "invalidOtp": "சரியான 6-இலக்க OTPஐ உள்ளிடவும்",
+    "otpSendFailed": "OTP அனுப்புவதில் தோல்வி. மீண்டும் முயற்சிக்கவும்.",
+    "otpVerificationFailed": "தவறான OTP. மீண்டும் முயற்சிக்கவும்."
+  },
+  "navigation": {
+    "home": "முகப்பு",
+    "mandirs": "கோவில்கள்",
+    "shorts": "ஷார்ட்ஸ்",
+    "donations": "நன்கொடைகள்",
+    "profile": "சுயவிவரம்"
+  },
+  "home": {
+    "greeting": "வணக்கம்",
+    "loadingLocation": "இருப்பிடம் ஏற்றப்படுகிறது...",
+    "nearbyMandirs": "அருகிலுள்ள கோவில்கள்",
+    "upcomingEvents": "வரவிருக்கும் நிகழ்வுகள்"
+  },
+  "error": "பிழை"
+}

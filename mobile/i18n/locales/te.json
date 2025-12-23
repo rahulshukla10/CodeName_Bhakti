@@ -1,0 +1,29 @@
+{
+  "auth": {
+    "welcome": "భక్తి హబ్‌కు స్వాగతం",
+    "enterPhoneNumber": "కొనసాగించడానికి మీ ఫోన్ నంబర్‌ను నమోదు చేయండి",
+    "phoneNumberPlaceholder": "ఫోన్ నంబర్",
+    "sendOtp": "OTP పంపండి",
+    "verifyOtp": "OTP ధృవీకరించండి",
+    "enterOtpSent": "{{phone}}కు పంపిన OTPని నమోదు చేయండి",
+    "verify": "ధృవీకరించండి",
+    "invalidPhoneNumber": "దయచేసి చెల్లుబాటు అయ్యే ఫోన్ నంబర్‌ను నమోదు చేయండి",
+    "invalidOtp": "దయచేసి చెల్లుబాటు అయ్యే 6-అంకెల OTPని నమోదు చేయండి",
+    "otpSendFailed": "OTP పంపడం విఫలమైంది. దయచేసి మళ్లీ ప్రయత్నించండి.",
+    "otpVerificationFailed": "చెల్లని OTP. దయచేసి మళ్లీ ప్రయత్నించండి."
+  },
+  "navigation": {
+    "home": "హోమ్",
+    "mandirs": "దేవాలయాలు",
+    "shorts": "షార్ట్స్",
+    "donations": "దానాలు",
+    "profile": "ప్రొఫైల్"
+  },
+  "home": {
+    "greeting": "స్వాగతం",
+    "loadingLocation": "స్థానం లోడ్ అవుతోంది...",
+    "nearbyMandirs": "సమీప దేవాలయాలు",
+    "upcomingEvents": "రాబోయే కార్యక్రమాలు"
+  },
+  "error": "లోపం"
+}

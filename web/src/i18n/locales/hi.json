@@ -1,0 +1,22 @@
+{
+  "auth": {
+    "welcome": "भक्ति हब में आपका स्वागत है",
+    "enterPhoneNumber": "जारी रखने के लिए अपना फोन नंबर दर्ज करें",
+    "phoneNumberPlaceholder": "फ़ोन नंबर",
+    "sendOtp": "OTP भेजें",
+    "verify": "सत्यापित करें"
+  },
+  "navigation": {
+    "home": "होम",
+    "mandirs": "मंदिर",
+    "events": "कार्यक्रम",
+    "donations": "दान",
+    "profile": "प्रोफ़ाइल"
+  },
+  "home": {
+    "welcome": "स्वागत है",
+    "nearbyMandirs": "आस-पास के मंदिर",
+    "upcomingEvents": "आगामी कार्यक्रम"
+  }
+}
+

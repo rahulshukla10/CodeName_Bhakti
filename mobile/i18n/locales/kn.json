@@ -1,0 +1,29 @@
+{
+  "auth": {
+    "welcome": "ಭಕ್ತಿ ಹಬ್‌ಗೆ ಸುಸ್ವಾಗತ",
+    "enterPhoneNumber": "ಮುಂದುವರಿಸಲು ನಿಮ್ಮ ಫೋನ್ ಸಂಖ್ಯೆಯನ್ನು ನಮೂದಿಸಿ",
+    "phoneNumberPlaceholder": "ಫೋನ್ ಸಂಖ್ಯೆ",
+    "sendOtp": "OTP ಕಳುಹಿಸಿ",
+    "verifyOtp": "OTP ಪರಿಶೀಲಿಸಿ",
+    "enterOtpSent": "{{phone}} ಗೆ ಕಳುಹಿಸಿದ OTP ನಮೂದಿಸಿ",
+    "verify": "ಪರಿಶೀಲಿಸಿ",
+    "invalidPhoneNumber": "ದಯವಿಟ್ಟು ಮಾನ್ಯವಾದ ಫೋನ್ ಸಂಖ್ಯೆಯನ್ನು ನಮೂದಿಸಿ",
+    "invalidOtp": "ದಯವಿಟ್ಟು ಮಾನ್ಯವಾದ 6-ಅಂಕಿಯ OTP ನಮೂದಿಸಿ",
+    "otpSendFailed": "OTP ಕಳುಹಿಸಲು ವಿಫಲವಾಗಿದೆ. ದಯವಿಟ್ಟು ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.",
+    "otpVerificationFailed": "ಅಮಾನ್ಯವಾದ OTP. ದಯವಿಟ್ಟು ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ."
+  },
+  "navigation": {
+    "home": "ಮುಖಪುಟ",
+    "mandirs": "ದೇವಾಲಯಗಳು",
+    "shorts": "ಶಾರ್ಟ್ಸ್",
+    "donations": "ದಾನಗಳು",
+    "profile": "ಪ್ರೊಫೈಲ್"
+  },
+  "home": {
+    "greeting": "ಸ್ವಾಗತ",
+    "loadingLocation": "ಸ್ಥಳ ಲೋಡ್ ಆಗುತ್ತಿದೆ...",
+    "nearbyMandirs": "ಹತ್ತಿರದ ದೇವಾಲಯಗಳು",
+    "upcomingEvents": "ಮುಂಬರುವ ಕಾರ್ಯಕ್ರಮಗಳು"
+  },
+  "error": "ದೋಷ"
+}

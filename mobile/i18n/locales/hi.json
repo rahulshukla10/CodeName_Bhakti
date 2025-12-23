@@ -1,0 +1,30 @@
+{
+  "auth": {
+    "welcome": "भक्ति हब में आपका स्वागत है",
+    "enterPhoneNumber": "जारी रखने के लिए अपना फोन नंबर दर्ज करें",
+    "phoneNumberPlaceholder": "फ़ोन नंबर",
+    "sendOtp": "OTP भेजें",
+    "verifyOtp": "OTP सत्यापित करें",
+    "enterOtpSent": "{{phone}} पर भेजे गए OTP को दर्ज करें",
+    "verify": "सत्यापित करें",
+    "invalidPhoneNumber": "कृपया एक वैध फोन नंबर दर्ज करें",
+    "invalidOtp": "कृपया एक वैध 6 अंकीय OTP दर्ज करें",
+    "otpSendFailed": "OTP भेजने में विफल। कृपया पुन: प्रयास करें।",
+    "otpVerificationFailed": "अमान्य OTP। कृपया पुन: प्रयास करें।"
+  },
+  "navigation": {
+    "home": "होम",
+    "mandirs": "मंदिर",
+    "shorts": "शॉर्ट्स",
+    "donations": "दान",
+    "profile": "प्रोफ़ाइल"
+  },
+  "home": {
+    "greeting": "स्वागत है",
+    "loadingLocation": "स्थान लोड हो रहा है...",
+    "nearbyMandirs": "आस-पास के मंदिर",
+    "upcomingEvents": "आगामी कार्यक्रम"
+  },
+  "error": "त्रुटि"
+}
+

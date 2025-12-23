@@ -1,0 +1,42 @@
+{
+  "expo": {
+    "name": "Bhakti Hub",
+    "slug": "bhakti-hub",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.bhaktihub.app"
+    },
+    "android": {
+      "package": "com.bhaktihub.app",
+      "permissions": [
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION",
+        "CAMERA",
+        "RECORD_AUDIO"
+      ]
+    },
+    "web": {
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-location",
+        {
+          "locationAlwaysAndWhenInUsePermission": "Allow Bhakti Hub to use your location to find nearby mandirs and events."
+        }
+      ]
+    ],
+    "scheme": "bhakti-hub"
+  }
+}
+

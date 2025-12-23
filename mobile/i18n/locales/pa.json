@@ -1,0 +1,29 @@
+{
+  "auth": {
+    "welcome": "ਭਕਤੀ ਹੱਬ ਵਿੱਚ ਤੁਹਾਡਾ ਸੁਆਗਤ ਹੈ",
+    "enterPhoneNumber": "ਜਾਰੀ ਰੱਖਣ ਲਈ ਆਪਣਾ ਫ਼ੋਨ ਨੰਬਰ ਦਰਜ ਕਰੋ",
+    "phoneNumberPlaceholder": "ਫ਼ੋਨ ਨੰਬਰ",
+    "sendOtp": "OTP ਭੇਜੋ",
+    "verifyOtp": "OTP ਦੀ ਪੁਸ਼ਟੀ ਕਰੋ",
+    "enterOtpSent": "{{phone}} ਨੂੰ ਭੇਜਿਆ OTP ਦਰਜ ਕਰੋ",
+    "verify": "ਪੁਸ਼ਟੀ ਕਰੋ",
+    "invalidPhoneNumber": "ਕਿਰਪਾ ਕਰਕੇ ਇੱਕ ਵੈਧ ਫ਼ੋਨ ਨੰਬਰ ਦਰਜ ਕਰੋ",
+    "invalidOtp": "ਕਿਰਪਾ ਕਰਕੇ ਇੱਕ ਵੈਧ 6-ਅੰਕ OTP ਦਰਜ ਕਰੋ",
+    "otpSendFailed": "OTP ਭੇਜਣ ਵਿੱਚ ਅਸਫਲ। ਕਿਰਪਾ ਕਰਕੇ ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ।",
+    "otpVerificationFailed": "ਗਲਤ OTP। ਕਿਰਪਾ ਕਰਕੇ ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ।"
+  },
+  "navigation": {
+    "home": "ਘਰ",
+    "mandirs": "ਮੰਦਰ",
+    "shorts": "ਸ਼ਾਰਟਸ",
+    "donations": "ਦਾਨ",
+    "profile": "ਪ੍ਰੋਫਾਈਲ"
+  },
+  "home": {
+    "greeting": "ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ",
+    "loadingLocation": "ਸਥਾਨ ਲੋਡ ਹੋ ਰਿਹਾ ਹੈ...",
+    "nearbyMandirs": "ਨੇੜਲੇ ਮੰਦਰ",
+    "upcomingEvents": "ਆਉਣ ਵਾਲੇ ਸਮਾਗਮ"
+  },
+  "error": "ਗਲਤੀ"
+}

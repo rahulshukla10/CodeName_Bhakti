@@ -1,0 +1,29 @@
+{
+  "auth": {
+    "welcome": "ഭക്തി ഹബിലേക്ക് സ്വാഗതം",
+    "enterPhoneNumber": "തുടരാൻ നിങ്ങളുടെ ഫോൺ നമ്പർ നൽകുക",
+    "phoneNumberPlaceholder": "ഫോൺ നമ്പർ",
+    "sendOtp": "OTP അയയ്ക്കുക",
+    "verifyOtp": "OTP പരിശോധിക്കുക",
+    "enterOtpSent": "{{phone}} ലേക്ക് അയച്ച OTP നൽകുക",
+    "verify": "പരിശോധിക്കുക",
+    "invalidPhoneNumber": "സാധുവായ ഫോൺ നമ്പർ നൽകുക",
+    "invalidOtp": "സാധുവായ 6-അക്ക OTP നൽകുക",
+    "otpSendFailed": "OTP അയയ്ക്കുന്നത് പരാജയപ്പെട്ടു. വീണ്ടും ശ്രമിക്കുക.",
+    "otpVerificationFailed": "അസാധുവായ OTP. വീണ്ടും ശ്രമിക്കുക."
+  },
+  "navigation": {
+    "home": "ഹോം",
+    "mandirs": "ക്ഷേത്രങ്ങൾ",
+    "shorts": "ഷോർട്ട്സ്",
+    "donations": "സംഭാവനകൾ",
+    "profile": "പ്രൊഫൈൽ"
+  },
+  "home": {
+    "greeting": "സ്വാഗതം",
+    "loadingLocation": "സ്ഥാനം ലോഡ് ചെയ്യുന്നു...",
+    "nearbyMandirs": "സമീപത്തുള്ള ക്ഷേത്രങ്ങൾ",
+    "upcomingEvents": "വരാനിരിക്കുന്ന പരിപാടികൾ"
+  },
+  "error": "പിശക്"
+}
